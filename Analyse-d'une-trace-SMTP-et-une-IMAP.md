@@ -48,6 +48,8 @@ Port : 143
 
 Protocol de transport : TCP
 
+<hr>
+
 ### En-tête
 
 ![image](https://github.com/user-attachments/assets/6d63ff20-3bf5-4915-a585-b46d071ef7b1)
