@@ -4,6 +4,8 @@ Port : 25
 
 Protocol de transport : TCP
 
+<hr>
+
 Les deux traces proviennent de traces capturées entre le switch et le serveur mail du labo GNS3. Pour lancer une requête mail j'ai réaliser la commande "telnet mail.woodytoys.lab 25" (SMTP) et "telnet mail.woodytoys.lab 143" (IMAP).
 
 Ici, le moyen de stocker, recevoir et transmettre un mail est **Postfix**. C'est le service que nous utilisons. Le port standard pour SMTP est le **port 25**.
