@@ -1,6 +1,7 @@
 ## Analyse d'une trace **SMTP**
 
 Port : 25
+
 Protocol de transport : TCP
 
 Les deux traces proviennent de traces capturées entre le switch et le serveur mail du labo GNS3. Pour lancer une requête mail j'ai réaliser la commande "telnet mail.woodytoys.lab 25" (SMTP) et "telnet mail.woodytoys.lab 143" (IMAP).
@@ -42,6 +43,7 @@ Donc en finalité, on peut voir que ce sera toujours le même cycle qui se rép�
 ## Analyse d'une trace **IMAP**
 
 Port : 143
+
 Protocol de transport : TCP
 
 ### En-tête
