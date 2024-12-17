@@ -71,3 +71,5 @@ Lors d'une réponse **IMAP**, il confirme juste qu'il y a une réponse (cette li
 * "_FETCH_" qui permet le récupération des mails
 
 * Et enfin, "_LOGOUT_" qui déconnecte l'utilisateur de sa session.
+
+Ici aussi, on a comme en **SMTP** un cycle qui se répètera. Connexion TCP, LOGIN, SELECT INBOX, FETCH et enfin LOGOUT.
