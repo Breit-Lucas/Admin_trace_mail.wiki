@@ -11,3 +11,5 @@ C'est alors le protocole SMTP qui effectue les transfert entre les serveurs. Act
 C'est lorsque _toto_ veut consulter ses mails qu'il va utiliser le **MUA** pour se connecter, c'est ici que le protocole **IMAP** (Internet Message Access Protocol, qui permet de stocker les e-mails, ...) entre en jeux et va permettre de récupérer et lire les mails stockés. 
 
 Dans notre cas ici, _tutu_ et _toto_ utilisent le même serveur mail. Par conséquent, la partie avec les deux requête DNS ne sont pas nécessaires.
+
+(exemple pris du cours)
